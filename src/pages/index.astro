@@ -11,12 +11,12 @@ import Layout from '../layouts/Layout.astro';
   <!-- Header fijo limpio -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-neutral-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <!-- Logo -->
+       <!-- Logo -->
       <a href="#" class="flex items-center shrink-0">
         <img
-          src="https://res.cloudinary.com/dv47hepr4/image/upload/e_trim/v1798152084/Gemini_Generated_Image_4328d5358a9ec62e_ffsy0v.jpg"
+          src="https://res.cloudinary.com/dv47hepr4/image/upload/e_trim/f_auto,q_auto/v1798152807/Gemini_Generated_Image_4328d5358a9ec62e_hypgpr.png"
           alt="Elixir 506"
-          class="h-14 sm:h-16 w-auto object-contain"
+          class="h-12 sm:h-14 w-auto object-contain"
         />
       </a>
 
@@ -156,14 +156,18 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
-  <!-- Footer minimalista -->
+    <!-- Footer minimalista -->
   <footer class="bg-white border-t border-neutral-200 py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-center sm:text-left">
-        <span class="font-serif font-bold text-lg text-[#111111]">
-          Elixir <span class="text-[#B8911F]">506</span>
-        </span>
-        <p class="text-xs text-neutral-500 mt-0.5">Zona de los Santos, Costa Rica © 2026</p>
+      <div class="flex flex-col items-center sm:items-start">
+        <a href="#" class="inline-block">
+          <img
+            src="https://res.cloudinary.com/dv47hepr4/image/upload/e_trim/f_auto,q_auto/v1798152807/Gemini_Generated_Image_4328d5358a9ec62e_hypgpr.png"
+            alt="Elixir 506"
+            class="h-9 w-auto object-contain"
+          />
+        </a>
+        <p class="text-xs text-neutral-500 mt-1.5">Zona de los Santos, Costa Rica © 2026</p>
       </div>
 
       <div class="flex items-center gap-3">
@@ -185,6 +189,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
     </div>
   </footer>
+
 
   <!-- Modal de detalles -->
   <div id="detailsModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
